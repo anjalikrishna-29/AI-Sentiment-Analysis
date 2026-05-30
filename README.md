@@ -1,2 +1,15 @@
-# AI-Sentiment-Analysis
-AI-powered sentiment analysis web application built using Hugging Face Transformers and Gradio to classify text as positive or negative.
+---
+title: Sentiment Analyzer
+emoji: 📈
+colorFrom: blue
+colorTo: yellow
+sdk: gradio
+sdk_version: 6.15.2
+python_version: '3.13'
+app_file: app.py
+pinned: false
+license: mit
+short_description: An AI-powered Sentiment Analysis application
+---
+
+Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
